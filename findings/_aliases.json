@@ -13,6 +13,9 @@
       "V* BZ Cru",
       "2MASS J12425028-6303310"
     ],
+    "23-nearby-red-dwarf-systems-first-distances": [
+      "WISEA J065233.96+223046.8"
+    ],
     "2cxo-j185753-024010": [
       "2CXO J185753.6+024010"
     ],
@@ -21,9 +24,6 @@
       "RX J0508.4-2101B"
     ],
     "2m1807-spitzer-null": [
-      "2MASS J18071593+5015316",
-      "TIC 298554585",
-      "Gaia DR3 2123161836616023296",
       "WISEA J180715.95+501530.2"
     ],
     "2mass-j01265503-4817220": [
@@ -47,7 +47,7 @@
       "Gaia DR4 5744327241514202368"
     ],
     "2mass-j10075817-5218432-quintuple": [
-      "Gaia DR3 5356884426512791808"
+      "WISEA J100758.15-521843.8"
     ],
     "2mass-j10302767-3124042": [
       "Gaia DR4 5449026524561550464"
@@ -85,11 +85,12 @@
       "2MASS J19173903+0744429"
     ],
     "2mass-j2035-4940-7d": [
-      "2MASS J20352057+4940276",
-      "Gaia DR3 2179966902274219776"
+      "Gaia DR4 2179966902274219776",
+      "WISEA J203520.68+494027.0"
     ],
     "2mass-j20421922-4213277": [
-      "[GPD88] 081.972-0.007"
+      "Gaia DR4 2066472769434291712",
+      "WISEA J204219.21+421327.7"
     ],
     "2mass-j21480080-0848308-quintuple": [
       "WISEA J214800.86+084830.5"
@@ -107,6 +108,9 @@
       "Gaia DR3 2034031438383765760",
       "2MASS J19554232+3205492"
     ],
+    "4xmm-j051837-692425-ngc-1916": [
+      "2MASS J05183757-6924261"
+    ],
     "4xmm-j124318-631605": [
       "2XMM J124318.3-631604"
     ],
@@ -114,6 +118,7 @@
       "2XMM J181827.2-154832"
     ],
     "5xmm-j174117-301637-hot-iron-line": [
+      "Gaia DR4 4056914924000877696",
       "2MASS J17411714-3016361"
     ],
     "5xmm-j231833-cv-candidate": [
@@ -128,23 +133,17 @@
       "Gaia DR3 5733690256790128768"
     ],
     "71-tau-companion-orbit": [
-      "* 71 Tau",
-      "TIC 60879864",
-      "HIP 20713",
-      "Gaia DR3 3312759303913978624",
-      "2MASS J04262073+1537060",
-      "BD+15 625",
-      "HD 28052",
-      "HR 1394",
-      "TYC 1265-1176-1",
-      "V* V777 Tau",
-      "UCAC4 529-008497"
+      "Gaia DR4 3312759303913978624",
+      "V0777 Tau"
     ],
     "a2744-dec-2023-transient-candidate": [
-      "[BML2002] 837"
+      "AC 118:[SED2002] 143"
     ],
     "abell2744-uncover14709-dropout-supernova": [
-      "[MAC2016] A2744cl 1192"
+      "UNCOVER DR1 08781"
+    ],
+    "abell370-giant-arc-variable-sources-jwst": [
+      "ABELL 0370:[NJE2023] 021.1"
     ],
     "abell4038-euclid-dr1-13-udgs": [
       "WISEA J234931.83-282315.6"
@@ -160,11 +159,17 @@
       "Gaia DR4 4637022786420930688"
     ],
     "alpha-centauri-passes-to-2050": [
-      "2MASS J14392160-6049528",
-      "TIC 399656601"
+      "Gaia DR4 5878475837752100352",
+      "2MASS J14392160-6049528"
     ],
     "alpha-circini-dark-orbit-rv": [
       "Gaia DR4 5849837854861497856"
+    ],
+    "alternating-minute-cycles": [
+      "Gaia DR4 3397343732709701248"
+    ],
+    "am1-roman-rubin-stream-and-variables": [
+      "Gaia DR4 4829786008202308736"
     ],
     "an-cam-third-star": [
       "V* AN Cam",
@@ -3478,6 +3483,8 @@
     "allsky-3-erosita-dark-tdes-gaia-dr4": "242.5059,33.0224",
     "allwise-j020241-carbon-mira": "30.6729,-76.5909",
     "alpha-circini-dark-orbit-rv": "220.6247,-64.9762",
+    "alternating-minute-cycles": "82.9052,17.5367",
+    "am1-roman-rubin-stream-and-variables": "58.7596,-49.6153",
     "ap-col-gaia-dr4-jwst-1184": "91.2174,-34.5583",
     "asas-j091029-4855-single-lined-dark-companion": "137.6193,-48.9236",
     "asassn-14dx-infrared-rise": "38.6159,-4.9087",
